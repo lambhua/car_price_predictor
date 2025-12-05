@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+            text-align: center;background-color: orange;
+        } </style></head><body>
+<h1 style="color:green ">Car Price Predictor</h1>
+
+
+<form method='post' action="/action_page.php">
+ <label for="car_name"><b>Car Name:</b></label><br>
+  <select id="car_name" name="car_name" >
+
+      {% for car_name in car_name %}
+    <option value="{{car_name}}">{{car_name}}</option>
+      {% endfor %}
+    </select>
+    <br><br>
+
+
+  <label for="company"><b>Company:</b></label><br>
+  <select id="company" name="company" >
+        {% for company in company %}
+    <option value="{{company}}">{{company}}</option>
+        {%  endfor  %}
+    </select><br><br>
+  <label for="year"><b>Year:</b></label><br>
+  <select id="year" name="year" >
+        {%  for year in year  %}
+    <option value="{{year}}">{{year}}</option>
+        {% endfor %}></select><br><br>
+<label for="kms_driven"><b>Kms_driven:</b></label><br>
+  <input type="number" id="kms_driven" name="fname" value="" ><br><br>
+  <label for="fuel_type"><b>Fuel_type:</b></label><br>
+<select id="fuel_type" name="fuel_type"  >
+        {% for fuel_type in fuel_type %}
+    <option value="{{fuel_type}}">{{fuel_type}}</option>
+        {% endfor %}</select><br><br>r>
+
+  <button on-click="predict">Predict</button><br><br><br>
+
+
+<label style=":font-size:29x"><b>The Price of car is : </b></label>
+</form>
+
+
+</body>
+</html>
+
